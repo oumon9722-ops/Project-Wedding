@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ounnith | Project Wedding</title>
+    <!-- Links to your project's main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Basic styling so this page looks great right away */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfbf7;
+            color: #333;
+        }
+        header {
+            background-color: #fff;
+            padding: 15px 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #b76e79;
+            text-decoration: none;
+        }
+        nav a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+        }
+        nav a:hover, nav a.active {
+            color: #b76e79;
+        }
+        .profile-container {
+            max-width: 800px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .profile-container h1 {
+            color: #b76e79;
+            margin-bottom: 10px;
+        }
+        .role {
+            font-size: 1.1rem;
+            color: #777;
+            margin-bottom: 25px;
+        }
+        .bio {
+            line-height: 1.7;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        .services-list {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .tag {
+            background-color: #f9ebed;
+            color: #b76e79;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #b76e79;
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #9e5a65;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <a href="index.html" class="logo">Project Wedding</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="packages.html">Packages</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="information.html">Info</a>
+            <a href="ounnith.html" class="active">Ounnith</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="profile-container">
+        <h1>Ounnith</h1>
+        <p class="role">Wedding Coordinator &amp; Web Developer</p>
+
+        <div class="bio">
+            <p>
+                Welcome to my page! I am part of the <strong>Project Wedding</strong> team, 
+                dedicated to helping couples plan unforgettable celebrations. From coordinating 
+                event timelines to managing catering, decoration, and photography, my goal is 
+                to make every detail stress-free and memorable.
+            </p>
+        </div>
+
+        <div class="services-list">
+            <span class="tag">Event Planning</span>
+            <span class="tag">Vendor Coordination</span>
+            <span class="tag">Decoration Setup</span>
+            <span class="tag">Guest Management</span>
+        </div>
+
+        <a href="contact.html" class="btn">Get in Touch</a>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Project Wedding. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
