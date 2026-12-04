@@ -617,7 +617,7 @@
             });
         });
 
-        // Custom Toast Notification Function (Replaces alert)
+        
         function showToast(message, type = 'success') {
             const container = document.getElementById('toast-container');
             const toast = document.createElement('div');
@@ -638,7 +638,6 @@
                 toast.classList.remove('translate-y-4', 'opacity-0');
             });
 
-            // Remove after 3.5 seconds
             setTimeout(() => {
                 toast.classList.add('translate-y-4', 'opacity-0');
                 setTimeout(() => toast.remove(), 300);
