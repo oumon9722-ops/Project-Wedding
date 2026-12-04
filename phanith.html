@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Planning Checklist | Project Wedding</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #fdfbf7;
+            color: #332528;
+            font: 1rem/1.6 system-ui, sans-serif;
+        }
+
+        main {
+            max-width: 64rem;
+            margin: 0 auto;
+            padding: 2rem clamp(1rem, 5vw, 3rem) 3rem;
+        }
+
+        .home-link {
+            color: #783c50;
+            text-underline-offset: 0.2em;
+        }
+
+        header {
+            margin: 1.5rem 0;
+            padding: clamp(1.5rem, 6vw, 3.5rem);
+            border-radius: 1rem;
+            background: #5d3040;
+            color: #fff8f3;
+        }
+
+        h1, h2 {
+            margin: 0;
+            font-family: Georgia, serif;
+            line-height: 1.15;
+        }
+
+        h1 {
+            font-size: clamp(2.1rem, 6vw, 3.75rem);
+        }
+
+        header p {
+            max-width: 35rem;
+            margin: 0.75rem 0 0;
+        }
+
+        .checklist {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+            gap: 1rem;
+        }
+
+        section {
+            padding: 1.25rem;
+            border: 1px solid #e7d8d9;
+            border-radius: 0.75rem;
+            background: #fff;
+        }
+
+        h2 {
+            margin-bottom: 0.75rem;
+            color: #5d3040;
+            font-size: 1.4rem;
+        }
+
+        label {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            padding: 0.45rem 0;
+            cursor: pointer;
+        }
+
+        input[type="checkbox"] {
+            flex: 0 0 auto;
+            width: 1.15rem;
+            height: 1.15rem;
+            margin: 0.2rem 0 0;
+            accent-color: #783c50;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav aria-label="Main navigation">
+            <a class="home-link" href="index.html">← Back to Home</a>
+        </nav>
+
+        <header>
+            <h1>Wedding Planning Checklist</h1>
+            <p>Tick each task as you prepare for your wedding.</p>
+        </header>
+
+        <div class="checklist">
+            <section aria-labelledby="getting-started">
+                <h2 id="getting-started">Getting Started</h2>
+                <label><input type="checkbox"> Set your budget</label>
+                <label><input type="checkbox"> Choose a wedding date</label>
+                <label><input type="checkbox"> Draft your guest list</label>
+            </section>
+
+            <section aria-labelledby="bookings">
+                <h2 id="bookings">Book Your Services</h2>
+                <label><input type="checkbox"> Reserve your venue</label>
+                <label><input type="checkbox"> Book catering and decorations</label>
+                <label><input type="checkbox"> Book photography, makeup, and music</label>
+            </section>
+
+            <section aria-labelledby="final-week">
+                <h2 id="final-week">The Final Week</h2>
+                <label><input type="checkbox"> Confirm your guest count</label>
+                <label><input type="checkbox"> Confirm arrival times with vendors</label>
+                <label><input type="checkbox"> Share your wedding-day schedule</label>
+            </section>
+        </div>
+    </main>
+</body>
+</html> 
